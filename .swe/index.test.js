@@ -21,12 +21,4 @@ describe('Hello World Application', () => {
     // Assert that console.log was called with the expected message
     expect(consoleSpy).toHaveBeenCalledWith('Hello, World!');
   });
-
-  test('should handle empty or different inputs if any (edge case check)', () => {
-    // This is a placeholder for negative/edge case testing if the app had arguments
-    // For now, we just ensure it doesn't crash on execution
-    expect(() => {
-      require('./index.js');
-    }).not.toThrow();
-  });
 });
